@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuBella Ateliê · Foto-ímãs, lembrancinhas e papelaria personalizada</title>
+  <meta name="description" content="Foto-ímãs, lembrancinhas de festa, enfeites de Natal e papelaria personalizada feitos à mão no Rio de Janeiro. Monte seu pedido e envie pelo WhatsApp.">
+  <meta name="theme-color" content="#910124">
+  <meta property="og:title" content="LuBella Ateliê">
+  <meta property="og:description" content="Seu momento, nossa arte, uma lembrança para sempre. Monte seu pedido pelo WhatsApp.">
+  <meta property="og:image" content="img/foto-imas-kit.jpg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#catalogo">Pular para o catálogo</a>
+
+  <header class="topo">
+    <div class="topo__in">
+      <a class="marca" href="#inicio" aria-label="LuBella Ateliê, início">
+        <img src="img/icone.png" alt="" width="40" height="40">
+        <span class="marca__nome">LuBella</span>
+        <span class="marca__sub">Ateliê</span>
+      </a>
+      <nav class="menu" aria-label="Seções">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn btn--vinho btn--peq" data-whats href="#">WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO: a "porta da geladeira" -->
+    <section class="hero">
+      <div class="hero__texto">
+        <h1>Fotos que saem do celular e vão para a geladeira.</h1>
+        <p class="hero__lead">Foto-ímãs, lembrancinhas, enfeites e papelaria personalizada, feitos à mão no Rio. Escolha o kit aqui e o pedido chega pronto no nosso WhatsApp.</p>
+        <div class="hero__acoes">
+          <a class="btn btn--vinho" href="#catalogo">Montar meu pedido</a>
+          <a class="btn btn--linha" data-whats href="#">Tirar dúvida no WhatsApp</a>
+        </div>
+        <ul class="hero__provas">
+          <li>Prévia da arte antes de produzir</li>
+          <li>Foto-ímãs a partir de 3 dias úteis</li>
+          <li>Retirada sem custo ou motoboy</li>
+        </ul>
+      </div>
+
+      <div class="geladeira" aria-hidden="true">
+        <figure class="ima ima--1"><img src="img/foto-ima-mao.jpg" alt=""></figure>
+        <figure class="ima ima--2"><img src="img/estrela-natal.jpg" alt=""></figure>
+        <figure class="ima ima--3"><img src="img/lembrancinha-formatura.jpg" alt=""></figure>
+        <p class="nota nota--a">feito à mão,<br>um por um</p>
+        <p class="nota nota--b">brilho + base<br>magnética firme</p>
+        <svg class="seta" viewBox="0 0 120 90"><path d="M8 10 C 60 0, 100 30, 92 70" fill="none" stroke="#910124" stroke-width="3" stroke-linecap="round"/><path d="M80 60 L92 72 L102 58" fill="none" stroke="#910124" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO + MONTADOR -->
+    <section id="catalogo" class="secao">
+      <div class="secao__cab">
+        <h2>Catálogo</h2>
+        <p>Escolha o kit, ajuste a quantidade e toque em <strong>Adicionar ao pedido</strong>. No fim, o site monta a mensagem para o WhatsApp.</p>
+      </div>
+      <div class="filtros" role="group" aria-label="Filtrar catálogo" id="filtros"></div>
+      <div class="grade" id="grade" aria-live="polite"></div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="secao secao--caderno">
+      <div class="secao__cab">
+        <h2>Como funciona</h2>
+        <p>Do pedido à entrega em quatro passos. Você aprova tudo antes de a gente produzir.</p>
+      </div>
+
+      <ol class="passos">
+        <li class="passo">
+          <span class="passo__n" aria-hidden="true">1</span>
+          <h3>Escolha seu kit</h3>
+          <p>Monte o pedido no catálogo e toque em <strong>Enviar pedido pelo WhatsApp</strong>. A mensagem já vai com os itens e o valor.</p>
+        </li>
+        <li class="passo passo--largo">
+          <span class="passo__n" aria-hidden="true">2</span>
+          <h3>Envie suas fotos e dados</h3>
+          <p>Nomes, datas e tema vão por mensagem. As fotos, de preferência, como <strong>documento</strong>. Veja como escolher:</p>
+
+          <div class="dicas">
+            <div class="dica dica--sim">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="12" fill="#F6D55C"/><g stroke="#C9A227" stroke-width="4" stroke-linecap="round"><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13 13l6 6M45 45l6 6M13 51l6-6M45 19l6-6"/></g></svg>
+              <h4>Luz natural</h4>
+              <p>Perto da janela ou ao ar livre. Foto escura fica granulada no ímã.</p>
+            </div>
+            <div class="dica dica--nao">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="6" width="32" height="52" rx="6" fill="#fff" stroke="#6B5A60" stroke-width="3"/><rect x="21" y="14" width="22" height="30" fill="#E7D3D5"/><path d="M14 18l36 30M50 18L14 48" stroke="#910124" stroke-width="4" stroke-linecap="round"/></svg>
+              <h4>Nada de print</h4>
+              <p>Print de tela, foto de foto e imagem baixada do Instagram perdem nitidez. Mande a original.</p>
+            </div>
+            <div class="dica dica--sim">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="12" width="56" height="40" rx="4" fill="#E7D3D5"/><circle cx="24" cy="30" r="7" fill="#D96884"/><circle cx="40" cy="30" r="7" fill="#D96884"/><rect x="14" y="12" width="36" height="36" fill="none" stroke="#2F6AAE" stroke-width="3" stroke-dasharray="5 4"/></svg>
+              <h4>Pense no quadrado</h4>
+              <p>O ímã é quadrado. Deixe espaço em volta dos rostos para não cortar cabeça nem quem está na ponta.</p>
+            </div>
+            <div class="dica dica--sim">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 6h22l12 12v40H16z" fill="#fff" stroke="#2F6AAE" stroke-width="3"/><path d="M38 6v12h12" fill="none" stroke="#2F6AAE" stroke-width="3"/><path d="M23 34h18M23 42h18" stroke="#2F6AAE" stroke-width="3" stroke-linecap="round"/></svg>
+              <h4>Envie como documento</h4>
+              <p>No WhatsApp: clipe › Documento › escolha a foto. Assim ela chega sem compressão.</p>
+            </div>
+          </div>
+        </li>
+        <li class="passo">
+          <span class="passo__n" aria-hidden="true">3</span>
+          <h3>Pague o sinal e aprove a prévia</h3>
+          <p>Com o sinal de 50% no Pix, começamos a arte. Você recebe a prévia, confere nomes, datas e enquadramento e pode pedir 2 ajustes. Só produzimos depois do seu "aprovado".</p>
+        </li>
+        <li class="passo">
+          <span class="passo__n" aria-hidden="true">4</span>
+          <h3>Produção e entrega</h3>
+          <p>Produzimos à mão e avisamos quando estiver pronto. Retire com hora marcada, chame um motoboy ou receba pelos Correios.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section id="duvidas" class="secao">
+      <div class="secao__cab">
+        <h2>Dúvidas frequentes</h2>
+      </div>
+      <div class="faq" id="faq"></div>
+      <p class="faq__mais">Não achou sua resposta? <a data-whats href="#">Pergunte no WhatsApp</a>.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__in">
+      <img src="img/logo.jpg" alt="Logo LuBella Ateliê" width="96" height="96" class="rodape__logo">
+      <div>
+        <p class="rodape__slogan" id="slogan"></p>
+        <p><a data-whats href="#">WhatsApp</a> · <a id="link-insta" href="#" target="_blank" rel="noopener">Instagram</a></p>
+        <p class="rodape__mini"><span id="cidade"></span> · Preços no Pix, sujeitos a confirmação no atendimento.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barra do pedido (aparece quando há itens) -->
+  <div class="barra" id="barra" hidden>
+    <div class="barra__info">
+      <span id="barra-qtd">0 itens</span>
+      <strong id="barra-total">R$ 0,00</strong>
+    </div>
+    <button class="btn btn--vinho" id="abrir-pedido" type="button">Ver meu pedido</button>
+  </div>
+
+  <!-- Painel do pedido -->
+  <dialog class="painel" id="painel" aria-labelledby="painel-titulo">
+    <form method="dialog" class="painel__fechar-form">
+      <button class="painel__fechar" aria-label="Fechar pedido">×</button>
+    </form>
+    <h2 id="painel-titulo">Seu pedido</h2>
+    <ul class="itens" id="itens"></ul>
+    <p class="vazio" id="vazio">Seu pedido está vazio. Escolha um kit no catálogo para começar.</p>
+
+    <form class="dados" id="dados" novalidate>
+      <label>Seu nome
+        <input name="nome" autocomplete="name" required placeholder="Como podemos te chamar?">
+      </label>
+      <label>Precisa até quando?
+        <input name="data" type="date">
+      </label>
+      <label>Tema, nomes ou observações
+        <textarea name="obs" rows="3" placeholder="Ex.: tema Fazendinha, nome Lara, 5 anos"></textarea>
+      </label>
+      <fieldset>
+        <legend>Entrega</legend>
+        <label class="opc"><input type="radio" name="entrega" value="Retirada com hora marcada" checked> Retirada</label>
+        <label class="opc"><input type="radio" name="entrega" value="Motoboy por aplicativo"> Motoboy</label>
+        <label class="opc"><input type="radio" name="entrega" value="Correios"> Correios</label>
+      </fieldset>
+      <fieldset>
+        <legend>Pagamento</legend>
+        <label class="opc"><input type="radio" name="pagamento" value="pix" checked> Pix</label>
+        <label class="opc"><input type="radio" name="pagamento" value="cartao"> Cartão (+5%)</label>
+      </fieldset>
+
+      <div class="resumo">
+        <p>Total estimado <strong id="total">R$ 0,00</strong></p>
+        <p class="resumo__obs" id="resumo-obs">Sinal de 50% no Pix para começar. Valor final confirmado no WhatsApp.</p>
+        <p class="aviso" id="aviso" role="alert" hidden></p>
+      </div>
+      <button class="btn btn--vinho btn--cheio" type="submit">Enviar pedido pelo WhatsApp</button>
+      <a class="link-envio" id="link-envio" href="#" target="_blank" rel="noopener" hidden>O WhatsApp não abriu? Toque aqui para abrir a conversa com o pedido.</a>
+    </form>
+  </dialog>
+
+  <a class="flutuante" data-whats href="#" aria-label="Falar com a LuBella no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3c.2.2 2.2 3.4 5.4 4.7 2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

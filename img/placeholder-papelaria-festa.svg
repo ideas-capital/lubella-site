@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Papelaria de festa">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#DCE9F6" stroke-width="2"/></pattern></defs>
+<rect width="800" height="800" fill="#FFF8F6"/><rect width="800" height="800" fill="url(#g)"/>
+<rect x="330" y="420" width="140" height="190" rx="10" fill="#F8CCCD" stroke="#910124" stroke-width="4"/>
+<path d="M400 160 L400 420" stroke="#6B5A60" stroke-width="5"/><path d="M300 170 h200 l-30 60 l30 60 h-200 l30 -60 z" fill="#910124"/><text x="400" y="242" text-anchor="middle" font-family="Fredoka, Arial" font-weight="600" font-size="40" fill="#FFF8F6">Lara 5</text>
+<path d="M150 610 L150 470 l60 -40 l60 40 L270 610 z" fill="#fff" stroke="#2F6AAE" stroke-width="4"/><path d="M530 610 L530 470 l60 -40 l60 40 L650 610 z" fill="#fff" stroke="#2F6AAE" stroke-width="4"/>
+<circle cx="210" cy="520" r="30" fill="#F6D55C"/><circle cx="590" cy="520" r="30" fill="#F6D55C"/><rect x="120" y="610" width="560" height="14" rx="7" fill="#E7D3D5"/>
+<text x="400" y="742" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="26" fill="#6B5A60">Foto ilustrativa · troque por uma foto real</text>
+</svg>
