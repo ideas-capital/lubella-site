@@ -23,6 +23,11 @@ lubella-site/
 5. Para criar um produto novo, copie um bloco inteiro `{ ... },` e mude `id`, `nome`, `descricao`, `imagem` e `opcoes`.
 6. Salve. O site publicado atualiza sozinho em 1 a 2 minutos.
 
+Faixa de aviso, ocasiões e sugestões (também em js/config.js)
+aviso: o texto da faixa vinho no topo (Natal, Dia das Mães, volta às aulas). Deixe aviso: "" para esconder.
+ocasioes: os cartões de "Para que é o seu pedido?". Cada um leva para uma categoria do catálogo.
+sugestoes: no pedido, o site sugere um produto que combina. Ex.: "foto-imas": "estrela-natal".
+
 Dica para reduzir o peso das fotos: use o site squoosh.app (grátis) e exporte em JPG com qualidade 75–80.
 
 ## Publicar pela primeira vez (GitHub + Cloudflare Pages, grátis)

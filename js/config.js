@@ -18,6 +18,33 @@ window.LUBELLA = {
   acrescimoCartao: 0.05,               // 5% a mais quando a cliente escolhe cartão
   pedidoMinimo: 40,                    // valor mínimo do pedido em R$
 
+  /* ---------- Faixa de aviso no topo do site ----------
+     Use para datas especiais (Natal, Dia das Mães, volta às aulas).
+     Para esconder a faixa, deixe vazio: aviso: ""                         */
+  aviso: "🎄 Pedidos de Natal abertos! Garanta sua data: monte o pedido aqui e envie pelo WhatsApp.",
+
+  /* ---------- "Para que é o seu pedido?" ----------
+     Cada cartão leva a cliente para uma categoria do catálogo.           */
+  ocasioes: [
+    { emoji: "🎁", titulo: "Presentear alguém",   texto: "Fotos da família, do casal ou dos amigos na geladeira.", categoria: "imas" },
+    { emoji: "🎈", titulo: "Festa ou evento",     texto: "Lembrancinhas com foto para aniversário, formatura e chá.", categoria: "lembrancas" },
+    { emoji: "🎄", titulo: "Natal",               texto: "Estrela com foto para a árvore ou para dar de presente.", categoria: "datas" },
+    { emoji: "✏️", titulo: "Volta às aulas",       texto: "Etiquetas com nome que aguentam lavagem.", categoria: "papelaria" },
+    { emoji: "💼", titulo: "Meu negócio",         texto: "Cartões de visita e adesivos com a sua marca.", categoria: "cartoes" }
+  ],
+
+  /* ---------- Sugestão no pedido ("combina com") ----------
+     Quando o produto da esquerda está no pedido, o site sugere o da direita. */
+  sugestoes: {
+    "foto-imas": "estrela-natal",
+    "estrela-natal": "foto-imas",
+    "lembrancinha-evento": "papelaria-festa",
+    "papelaria-festa": "lembrancinha-evento",
+    "etiquetas-escolares": "foto-imas",
+    "cartao-visita": "adesivos-negocio",
+    "adesivos-negocio": "cartao-visita"
+  },
+
   /* ---------- Filtros do catálogo (a ordem aqui é a ordem na tela) ---------- */
   categorias: [
     { id: "imas",       nome: "Foto-ímãs" },
